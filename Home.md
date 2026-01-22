@@ -16,7 +16,7 @@ Este endpoint permite a pesquisa de notícias e artigos publicados no Jornal da 
 
 ### Endpoint
 
-`/api/jornal/pesquisar.php`
+`/jornal/pesquisar.php`
 
 ### Parâmetros
 
@@ -64,7 +64,7 @@ Este endpoint fornece dados meteorológicos históricos e em tempo real para Mac
 
 ### Endpoint
 
-`/api/tempo/verificar.php`
+`/tempo/verificar.php`
 
 ### Parâmetros
 
@@ -116,7 +116,7 @@ Este endpoint permite a pesquisa de pontos de interesse (POIs) cadastrados no Ma
 
 ### Endpoint
 
-`/api/mapa/pesquisar.php`
+`/mapa/pesquisar.php`
 
 ### Parâmetros
 
@@ -162,7 +162,7 @@ Este endpoint lista os alertas de emergência ativos e recentes emitidos pela Ce
 
 ### Endpoint
 
-`/api/sos/listar_alertas.php`
+`/sos/listar_alertas.php`
 
 ### Parâmetros
 
@@ -203,7 +203,7 @@ Este endpoint permite verificar a saúde e o status operacional dos serviços e 
 
 ### Endpoint
 
-`/api/status/verificar.php`
+`/status/verificar.php`
 
 ### Parâmetros
 
