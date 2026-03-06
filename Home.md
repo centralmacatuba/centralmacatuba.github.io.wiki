@@ -33,4 +33,4 @@ Navegue pelos serviços abaixo para entender os endpoints, parâmetros e ver exe
 ## Links Úteis
 - [Site Oficial / Exemplos Interativos](https://centralmacatuba.github.io)
 - [Repositório GitHub](https://github.com/centralmacatuba/centralmacatuba.github.io)
-- **API Base:** `https://publica.api.centralmacatuba.eu.org/api`
+- **API Base:** `https://publica.api.centralmacatuba.qzz.io/api`
